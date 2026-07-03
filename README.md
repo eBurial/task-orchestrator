@@ -62,7 +62,7 @@ only ask when it's missing — then write it back so they never ask again:
 On any machine with Claude Code:
 
 ```
-/plugin marketplace add SamuelPrimus/task-orchestrator
+/plugin marketplace add eBurial/task-orchestrator
 /plugin install task-orchestrator
 ```
 
