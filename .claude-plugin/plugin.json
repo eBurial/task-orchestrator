@@ -1,0 +1,11 @@
+{
+  "name": "task-orchestrator",
+  "version": "1.0.0",
+  "description": "Conducts coding work through a ticket -> branch -> plan -> test -> verify -> review pipeline. start-task runs one task interactively; start-tasks fans several independent tasks out to parallel subagents in isolated git worktrees. Reuses the superpowers skills (brainstorming, writing-plans, using-git-worktrees, test-driven-development, verification-before-completion) and your Jira/Asana MCP servers.",
+  "author": {
+    "name": "Samuel Primus",
+    "email": "sammy.primus@gmail.com"
+  },
+  "license": "MIT",
+  "tags": ["workflow", "orchestration", "jira", "asana", "worktrees", "parallel", "tickets"]
+}

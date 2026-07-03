@@ -1,0 +1,21 @@
+{
+  "name": "task-orchestrator",
+  "description": "Ticket-to-review task orchestration skills for Claude Code — plan, branch, test, verify, and review work, single or in parallel.",
+  "owner": {
+    "name": "Samuel Primus",
+    "email": "sammy.primus@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "task-orchestrator",
+      "description": "Two skills that conduct coding work through a ticket -> branch -> plan -> test -> verify -> review pipeline. start-task runs one task interactively; start-tasks fans several independent tasks out to parallel subagents in isolated git worktrees.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "Samuel Primus",
+        "email": "sammy.primus@gmail.com"
+      },
+      "tags": ["workflow", "orchestration", "jira", "asana", "worktrees", "parallel", "tickets"]
+    }
+  ]
+}
